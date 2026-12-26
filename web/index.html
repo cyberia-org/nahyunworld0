@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💉 Nahyunworld 나현월드 (@nahyunworld0) — Nurse + IRL Streamer</title>
+  <meta name="description" content="💉Nurse+ streamer — IRL travel adventures, collabs & lifestyle streams. Official Rust + WASM creator landing page for @nahyunworld0." />
+  <meta property="og:title" content="💉 Nahyunworld 나현월드 (@nahyunworld0)" />
+  <meta property="og:description" content="South Korean nurse, IRL travel streamer, creator collabs, and lifestyle highlights." />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="sparkle" aria-hidden="true">✈️</span>
+        <span>Nahyunworld</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#prompt">IRL Log</a>
+        <a href="#socials">Socials</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img src="assets/avatar.jpg" alt="Nahyunworld 나현월드 (@nahyunworld0) avatar" width="160" height="160" />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@nahyunworld0 · 💉 Nurse + IRL Streamer</span>
+        <h1 id="hero-title">Nahyunworld 나현월드 — IRL travel &amp; everyday chaos</h1>
+        <p class="hero-sub">
+          South Korean nurse and live streamer sharing <strong>global IRL travel</strong> (LA, Egypt &amp; beyond),
+          chaotic <strong>creator collabs</strong>, and unfiltered lifestyle highlights across Twitch and YouTube.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://youtube.com/@nahyunworld0" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/nahyunworld" target="_blank" rel="noopener noreferrer">
+            📺 Live on Twitch
+          </a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/nahyunworld" target="_blank" rel="noopener noreferrer">
+            📸 Instagram
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Channel highlights">
+          <li>💉 Nurse + Streamer</li>
+          <li>✈️ Global IRL Travel</li>
+          <li>🤝 Creator Collabs</li>
+          <li>📺 Live on Twitch</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="featured" class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title">Featured IRL Streams &amp; Highlights</h2>
+          <p class="section-sub">Filter travel clips, collabs, and stream highlights powered by Rust + WebAssembly.</p>
+        </div>
+        <div class="watchlist-bar" aria-live="polite">
+          <span>Watchlist: <strong id="watchlist-count">0</strong> clips (<strong id="watchlist-mins">0</strong> mins)</span>
+          <button id="clear-watchlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Video categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search videos</span>
+          <input id="search" type="search" placeholder="Search LA, Egypt, costco…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="prompt" class="section quest-section" aria-labelledby="prompt-title">
+      <div class="quest-card">
+        <div>
+          <span class="quest-kicker">IRL Passport Dispatch</span>
+          <h2 id="prompt-title">Today's IRL Adventure &amp; Wellness Prompt</h2>
+          <p id="prompt-text" class="quest-text">Loading prompt…</p>
+        </div>
+        <button id="roll-prompt" class="btn btn-primary" type="button">Roll IRL Prompt ✈️</button>
+      </div>
+    </section>
+
+    <section id="socials" class="section" aria-labelledby="socials-title">
+      <h2 id="socials-title">Socials &amp; Links</h2>
+      <p class="section-sub">Catch live IRL streams, travel Shorts, and daily updates everywhere.</p>
+      <div class="social-grid">
+        <a class="social-card" href="https://youtube.com/@nahyunworld0" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>YouTube</strong>
+            <span>@nahyunworld0 · Vlogs &amp; Shorts</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.twitch.tv/nahyunworld" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📺</span>
+          <div>
+            <strong>Twitch</strong>
+            <span>twitch.tv/nahyunworld · Live IRL</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.instagram.com/nahyunworld" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📸</span>
+          <div>
+            <strong>Instagram</strong>
+            <span>@nahyunworld · Travel &amp; Daily</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://linktr.ee/nahyunworld" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🔗</span>
+          <div>
+            <strong>Linktree</strong>
+            <span>linktr.ee/nahyunworld · All Links</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Community landing page for <a href="https://youtube.com/@nahyunworld0" target="_blank" rel="noopener noreferrer">@nahyunworld0</a> · Built with Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/nahyunworld0/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/nahyunworld0" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
