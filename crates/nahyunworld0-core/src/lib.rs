@@ -259,7 +259,10 @@ mod tests {
         // ID 2 (1m) + ID 4 (1m), duplicate 2 ignored, invalid 999 & "bad" ignored
         assert_eq!(watchlist_summary("2, 4, 2, 999, bad"), (2, 2));
         assert_eq!(watchlist_summary(""), (0, 0));
-        assert_eq!(watchlist_summary_json("1,5"), "{\"count\":2,\"total_mins\":1}");
+        assert_eq!(
+            watchlist_summary_json("1,5"),
+            "{\"count\":2,\"total_mins\":1}"
+        );
     }
 
     #[test]
